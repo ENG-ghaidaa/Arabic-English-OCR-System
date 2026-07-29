@@ -164,7 +164,7 @@ The project interface is hosted using **GitHub Pages**, allowing the website to 
 **Project Website:**
 
 https://jood143.github.io/arabic-ocr-system/
-
+https://simple-cello-00193906.figma.site/
 ## How to Use
 
 ### Step 1 — Open the Website
