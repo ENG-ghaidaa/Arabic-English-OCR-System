@@ -1,0 +1,1 @@
+# Arabic-English-OCR-System
