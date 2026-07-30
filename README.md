@@ -2,7 +2,7 @@
 
 A simple and user-friendly web interface designed to support the digitization of Arabic and English documents using Optical Character Recognition (OCR).
 
-The project provides an easy workflow for uploading an image or PDF document, previewing the uploaded file, and displaying the extracted text in a dedicated text area. The extracted content can then be copied or downloaded as a `.txt` file.
+The project provides an easy workflow for uploading an image or PDF document, previewing the uploaded file, and displaying the extracted text in a dedicated text area. 
 
 ## Project Overview
 
